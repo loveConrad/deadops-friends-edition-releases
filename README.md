@@ -8,5 +8,5 @@ An arcade zombie shooter on the swamp islands, alone or with up to three friends
   make it executable (`chmod +x DeadOps-linux.AppImage`) and run it. If it doesn't start, try
   `./DeadOps-linux.AppImage --appimage-extract-and-run`.
 
-The game looks for a new version when it starts, downloads it while you play, and installs it when you close the game.
+The game looks for a new version when it starts, downloads it while you play, and installs it the next time you start it.
 Everyone in an online game needs the same version.
