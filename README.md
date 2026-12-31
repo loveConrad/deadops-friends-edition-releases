@@ -7,9 +7,7 @@ An arcade zombie shooter on the swamp islands, alone or with up to three friends
 1. Open this in Safari: **https://loveconrad.github.io/deadops-friends-edition-releases/**
 2. Tap **Share** (no Share button? Tap **•••** first)
 3. Tap **Add to Home Screen**
-4. Play from the **Dead Ops icon** on your home screen
-
-Playing in Safari itself works, but it isn't full screen.
+4. Play **from your home screen** for the best experience
 
 ## Windows and Linux
 
