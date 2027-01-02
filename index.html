@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#08110f" />
+    <!-- on a phone's home screen it opens like an app, without the browser round it -->
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" href="./icon-64.png" />
+    <link rel="apple-touch-icon" href="./icon-180.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Dead Ops" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <title>Dead Ops: friends edition</title>
+    <meta
+      name="description"
+      content="A 3D arcade zombie shooter seen from a tilted overhead camera, in the style of Dead Ops Arcade, on moonlit swamp islands joined by wooden bridges. Seven cartoon characters: an Azorean terminator, a sumo wrestler, a limping carpenter, a music man with a subwoofer belly, a British person who only drinks tea, a prepper with his guns taped together, and a gunslinger with a guard goose. Packs, power-ups, zap traps and a boss in an exosuit. Solo or online co-op with friends, by keyboard and mouse or touch."
+    />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' https: wss:; object-src 'none'; base-uri 'none'"
+    />
+    <style>:root{--lightningcss-light: ;--lightningcss-dark:initial;color-scheme:dark;--bg:#08110f;--ink:#edeae0;--accent:#5fc4e8;--muted:#a3b0aa;--left:env(safe-area-inset-left,0px);--top:env(safe-area-inset-top,0px);--right:env(safe-area-inset-right,0px);--bottom:env(safe-area-inset-bottom,0px)}*{box-sizing:border-box;min-width:0}body{background:var(--bg);color:var(--ink);overscroll-behavior:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent;flex-direction:column;margin:0;font:15px/1.4 Inter,system-ui,sans-serif;display:flex;position:fixed;inset:0;overflow:hidden}main{flex:1;min-height:0;position:relative}canvas{touch-action:none;cursor:crosshair;background:#0b1f1d;width:100%;height:100%;position:absolute;top:0;left:0}#g{pointer-events:none}#c.over{background:0 0}canvas:focus{outline:none}canvas:focus-visible{outline:2px solid var(--accent);outline-offset:-4px}#code{color:var(--ink);letter-spacing:1px;-webkit-user-select:text;user-select:text;text-align:center;text-transform:uppercase;background:#0a1412eb;border:1.5px solid #edeae059;border-radius:12px;font:600 18px Inter,system-ui,sans-serif;position:absolute}#code::placeholder{color:var(--muted);letter-spacing:0;text-transform:none;font-size:14px}#code:focus{outline:2px solid var(--accent)}</style>
+    <script type="module" crossorigin src="./assets/index-CHA-tDy7.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-qX8Fh4d0.css">
+  </head>
+  <body>
+    <main>
+      <canvas
+        id="c"
+        tabindex="0"
+        aria-label="Game: a chain of swamp islands joined by bridges, in 3D, seen from above. On the title screen, the arrow keys or 1 to 7 change character, their ability keys show what each one does, G shows a combo, and Enter starts the game. Move with W A S D, aim with the mouse and click to attack. Right click or Q, Space and E use the character's abilities. F buys a trap at its switch. P pauses. M turns the music off. Play online from the title screen to team up with friends."
+      ></canvas>
+      <input
+        id="code"
+        hidden
+        aria-label="A friend's game code"
+        autocomplete="off"
+        autocapitalize="characters"
+        spellcheck="false"
+        maxlength="200"
+      />
+    </main>
+  </body>
+</html>

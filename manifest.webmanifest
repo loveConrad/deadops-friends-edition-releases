@@ -1,0 +1,13 @@
+{
+  "name": "Dead Ops: friends edition",
+  "short_name": "Dead Ops",
+  "start_url": ".",
+  "scope": ".",
+  "display": "fullscreen",
+  "background_color": "#08110f",
+  "theme_color": "#08110f",
+  "icons": [
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
